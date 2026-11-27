@@ -46,7 +46,7 @@ function extractRating(text) {
 }
 
 function extractCoupon(text) {
-  const m = (text || "").match(/cupom\s*:\s*([A-Za-z0-9][A-Za-z0-9_-]{2,40})/i);
+  const m = (text || "").match(/(?:cupom|c[óo]digo)\s*:\s*([A-Za-z0-9][A-Za-z0-9_-]{2,40})/i);
   return m ? m[1].toUpperCase() : null;
 }
 
